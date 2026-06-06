@@ -19,6 +19,11 @@ git rm --cached <filename>
 git commit -m "message for the commit"
 -> will commit (save) a file to git repository
 
+
+git restore <filename>
+-> it will not save the changes done in the file 
+
+
 #viewing changes
 git status
 -> to check on which branch you are currently working on and also shows any untracked files or staged files
