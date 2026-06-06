@@ -12,6 +12,10 @@ git config --global user.email "cshubham1727@gmail.com"
 git add <filename>
 -> will add a file to 'staging area'
 
+git rm --cached <filename>
+-> to remove the file from 'staged' to 'untracked'
+
+
 git commit -m "message for the commit"
 -> will commit (save) a file to git repository
 
@@ -21,3 +25,5 @@ git status
 
 git log
 -> shows history of all the commits with time stamp
+
+
