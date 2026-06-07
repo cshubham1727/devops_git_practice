@@ -21,7 +21,10 @@ git commit -m "message for the commit"
 
 
 git restore <filename>
--> it will not save the changes done in the file 
+-> it will not save the changes done in the file
+
+git add -p <filename>
+-> commit only part of a file 
 
 
 #viewing changes
