@@ -2,7 +2,10 @@ echo "cherry 1 added"
 echo "cherry 2 added"
 echo "X"
 <<<<<<< HEAD
+<<<<<<< HEAD
 echo "Y"
 echo "Z"
+=======
+>>>>>>> parent of a49e51d (Y)
 =======
 >>>>>>> parent of a49e51d (Y)
